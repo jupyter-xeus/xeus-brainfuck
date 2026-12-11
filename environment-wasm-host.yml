@@ -4,4 +4,4 @@ channels:
   - conda-forge
 dependencies:
   - nlohmann_json
-  - xeus-lite >=6.0,<7.0
+  - xeus-lite-static >=6.0,<7.0
